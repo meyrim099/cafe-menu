@@ -1,3 +1,9 @@
 from models import Dish
 
-# is_light() әдісі feature/is_light тармағында қосылады.
+dish1 = Dish("Salad", 1500, 250)
+dish2 = Dish("Burger", 2500, 400)
+
+assert dish1.is_light() == True
+assert dish2.is_light() == False
+
+print("Барлық тест сәтті өтті!")
